@@ -1,0 +1,38 @@
+<resources>
+    <string name="app_name">Music</string>
+    <string name="artist_unknown">Artista Desconocido</string>
+
+    <string name="player_default_title">Título de la canción</string>
+    <string name="player_default_artist">Artista</string>
+    <string name="album_art_description">Carátula del álbum</string>
+    <string name="play_button_description">Reproducir</string>
+    <string name="pause_button_description">Pausar</string>
+    <string name="stop_button_description">Detener</string>
+
+    <string name="adapter_album_prefix">Álbum:\u0020</string>
+
+    <string name="toast_audio_permission_denied">Permiso de audio denegado. Mostrando canciones de ejemplo.</string>
+    <string name="toast_notification_permission_denied">Permiso de notificación denegado. No se mostrarán notificaciones.</string>
+    <string name="toast_songs_loaded">Se cargaron %d canciones</string>
+
+    <string name="notification_channel_name">Reproducción de Música</string>
+    <string name="notification_channel_description">Notificaciones para el reproductor de música</string>
+    <string name="notification_action_play">Reproducir</string>
+    <string name="notification_action_pause">Pausar</string>
+    <string name="notification_action_stop">Detener</string>
+    <string name="notification_action_previous">Anterior</string>
+    <string name="notification_action_next">Siguiente</string>
+
+    <string name="song_icon_description">Ícono de canción</string>
+    <string name="widget_song_title_default">Selecciona una canción</string>
+    <string name="widget_artist_default">Artista</string>
+    <string name="widget_play_pause_description">Reproducir o pausar</string>
+    <string name="widget_stop_description">Detener</string>
+
+    <string name="widget_previous_description">Canción anterior</string>
+    <string name="widget_next_description">Siguiente canción</string>
+    <string name="widget_play_pause">Play/Pause</string>
+    <string name="widget_stop">Stop</string>
+    <string name="widget_next">Siguiente</string>
+
+</resources>

@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:padding="8dp"
+    android:background="@drawable/widget_background">
+
+    <TextView
+        android:id="@+id/widgetTitle"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:ellipsize="end"
+        android:maxLines="1"
+        android:text="Sin reproducir"
+        android:textSize="14sp"
+        android:layout_marginBottom="6dp"
+        android:layout_alignParentStart="true"
+        android:textColor="@android:color/black" /> <ImageButton
+    android:id="@+id/widgetPlayPause"
+    android:layout_width="48dp"
+    android:layout_height="48dp"
+    android:layout_below="@id/widgetTitle"
+    android:layout_alignParentStart="true"
+    android:contentDescription="@string/widget_play_pause"
+    android:src="@drawable/ic_play"
+    android:background="?attr/selectableItemBackgroundBorderless"
+    android:scaleType="centerInside" />
+
+    <ImageButton
+        android:id="@+id/widgetStop"
+        android:layout_width="48dp"
+        android:layout_height="48dp"
+        android:layout_below="@id/widgetTitle"
+        android:layout_toEndOf="@id/widgetPlayPause"
+        android:layout_marginStart="12dp"
+        android:contentDescription="@string/widget_stop"
+        android:src="@drawable/ic_stop"
+        android:background="?attr/selectableItemBackgroundBorderless"
+        android:scaleType="centerInside" />
+
+    <ImageButton
+        android:id="@+id/widgetNext"
+        android:layout_width="48dp"
+        android:layout_height="48dp"
+        android:layout_below="@id/widgetTitle"
+        android:layout_toEndOf="@id/widgetStop"
+        android:layout_marginStart="12dp"
+        android:contentDescription="@string/widget_next"
+        android:src="@drawable/ic_next"
+        android:background="?attr/selectableItemBackgroundBorderless"
+        android:scaleType="centerInside" />
+
+    <TextView
+        android:id="@+id/widgetSubtitle"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/widgetPlayPause"
+        android:text=""
+        android:textSize="12sp"
+        android:ellipsize="end"
+        android:maxLines="1"
+        android:layout_marginTop="6dp"
+        android:textColor="@android:color/black" /> </RelativeLayout>

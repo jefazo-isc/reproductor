@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  CAMBIO: Añadido 'xmlns:app' para poder usar 'app:icon' en los botones.
+  CAMBIO: Ajustado 'android:gravity' para un mejor centrado.
+-->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp"
+    android:gravity="center_horizontal"> <!-- Centrado horizontal -->
+
+    <!-- CAMBIO: Se usa @string para el contentDescription -->
+    <ImageView
+        android:id="@+id/album_art_imageview"
+        android:layout_width="300dp"
+        android:layout_height="300dp"
+        android:layout_marginTop="32dp"
+        android:layout_marginBottom="24dp"
+        android:contentDescription="@string/album_art_description"
+        android:scaleType="centerCrop"
+        android:src="@drawable/ic_play" /> <!-- se mantiene ic_play como placeholder -->
+
+    <!-- CAMBIO: Se usa @string para el texto -->
+    <TextView
+        android:id="@+id/song_title"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        android:text="@string/player_default_title"
+        android:gravity="center"
+        android:layout_marginBottom="8dp" />
+
+    <!-- CAMBIO: Se usa @string para el texto -->
+    <TextView
+        android:id="@+id/song_artist"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:textSize="18sp"
+        android:text="@string/player_default_artist"
+        android:gravity="center"
+        android:layout_marginBottom="32dp" />
+
+    <SeekBar
+        android:id="@+id/seek_bar"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="24dp" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center">
+
+        <!--
+          CAMBIO: Se quitaron los emojis de 'android:text'.
+          Se usa 'app:icon' para poner el drawable.
+          Se usa 'style' para que se vea como un botón de ícono.
+          Se usa 'contentDescription' para accesibilidad (leído de strings.xml).
+        -->
+        <Button
+            android:id="@+id/btn_play"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            style="@style/Widget.Material3.Button.IconButton"
+            app:icon="@drawable/ic_play"
+            android:contentDescription="@string/play_button_description"
+            android:textSize="16sp"
+            android:layout_margin="8dp" />
+
+        <Button
+            android:id="@+id/btn_pause"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            style="@style/Widget.Material3.Button.IconButton"
+            app:icon="@drawable/ic_pause"
+            android:contentDescription="@string/pause_button_description"
+            android:textSize="16sp"
+            android:layout_margin="8dp" />
+
+        <Button
+            android:id="@+id/btn_stop"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            style="@style/Widget.Material3.Button.IconButton"
+            app:icon="@drawable/ic_stop"
+            android:contentDescription="@string/stop_button_description"
+            android:textSize="16sp"
+            android:layout_margin="8dp" />
+
+    </LinearLayout>
+
+</LinearLayout>
